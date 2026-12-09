@@ -1,20 +1,20 @@
 {
-  "name": "pyliftover",
-  "package": "pyliftover",
-  "version": "1.0.0",
-  "title": "مكتبة pyliftover — مكتبة pyliftover للغة APL للغة APL",
-  "description": "مكتبة pyliftover للغة APL. كلمات عربية للغة APL تلف حزمة pyliftover.",
-  "entry": "pyliftover_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyliftover"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyliftover"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyliftover"
+ "name": "pyliftover",
+ "package": "pyliftover",
+ "version": "1.0.0",
+ "title": "مكتبة pyliftover للغة APL",
+ "description": "مكتبة pyliftover للغة APL. كلمات عربية للغة APL تلف حزمة pyliftover.",
+ "entry": "pyliftover_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyliftover"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyliftover"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyliftover"
 }
