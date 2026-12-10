@@ -3,7 +3,7 @@
  "package": "pyliftover",
  "version": "1.0.0",
  "title": "مكتبة pyliftover للغة APL",
- "description": "مكتبة pyliftover للغة APL. كلمات عربية للغة APL تلف حزمة pyliftover.",
+ "description": "تحويل إحداثيات الجينوم بين النسخ بأسماء عربية: ملفات السلسلة والفهارس.",
  "entry": "pyliftover_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
